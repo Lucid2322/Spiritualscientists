@@ -1,0 +1,134 @@
+:root {
+  --ink:#1a1a2e; --dusk:#16213e; --cosmos:#0f3460;
+  --gold:#c9a84c; --gold-soft:#e8c97d;
+  --mist:#f0ece4; --paper:#faf8f4;
+  --white:#ffffff; --text-body:#3d3b45; --text-muted:#7a7585;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; background: var(--paper); color: var(--text-body); font-size: 16px; line-height: 1.7; }
+
+/* NAV */
+nav { position: sticky; top: 0; z-index: 200; background: rgba(26,26,46,0.97); backdrop-filter: blur(8px); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 60px; border-bottom: 1px solid rgba(201,168,76,0.2); }
+.nav-brand { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 600; color: var(--gold); letter-spacing: 0.04em; text-decoration: none; }
+.nav-links { display: flex; gap: 1.8rem; }
+.nav-links a { color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; transition: color 0.2s; }
+.nav-links a:hover { color: var(--gold-soft); }
+
+/* HERO */
+.hero { background: linear-gradient(160deg, var(--ink) 0%, var(--cosmos) 100%); padding: 6rem 2rem 5rem; text-align: center; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 0%, rgba(201,168,76,0.12) 0%, transparent 70%); pointer-events: none; }
+.hero-label { display: inline-block; border: 1px solid rgba(201,168,76,0.5); color: var(--gold-soft); font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; padding: 0.35rem 1.1rem; border-radius: 20px; margin-bottom: 1.8rem; }
+.hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.6rem, 6vw, 4.8rem); font-weight: 300; color: var(--white); line-height: 1.15; margin-bottom: 1rem; }
+.hero h1 em { font-style: italic; color: var(--gold-soft); }
+.hero-sub { color: rgba(255,255,255,0.6); max-width: 540px; margin: 0 auto 1.2rem; font-size: 1rem; font-weight: 300; }
+.hero-tagline { font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--gold-soft); font-size: 1.05rem; margin-bottom: 2rem; opacity: 0.85; }
+.hero-divider { width: 48px; height: 1px; background: var(--gold); margin: 0 auto; opacity: 0.6; }
+
+/* CONTAINER */
+.container { max-width: 900px; margin: 0 auto; padding: 0 1.5rem; }
+
+/* SECTION HEADING */
+.section-head { text-align: center; padding: 4rem 0 2.5rem; }
+.section-head .eyebrow { display: block; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.7rem; }
+.section-head h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 400; color: var(--ink); line-height: 1.25; }
+
+/* FEATURED */
+.featured-card { background: var(--dusk); border-radius: 12px; padding: 2.8rem; margin-bottom: 2.5rem; border-left: 3px solid var(--gold); position: relative; cursor: pointer; transition: opacity 0.2s; }
+.featured-card:hover { opacity: 0.92; }
+.featured-tag { position: absolute; top: -11px; left: 2rem; background: var(--gold); color: var(--ink); font-size: 0.65rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.25rem 0.75rem; border-radius: 20px; }
+.qa-question { font-family: 'Cormorant Garamond', serif; font-size: 1.55rem; font-weight: 400; font-style: italic; color: var(--gold-soft); line-height: 1.35; margin-bottom: 1.2rem; }
+.qa-answer { color: rgba(255,255,255,0.8); font-size: 0.95rem; line-height: 1.9; }
+.qa-meta { margin-top: 1.5rem; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1rem; }
+.qa-date { font-size: 0.75rem; color: rgba(255,255,255,0.3); }
+.qa-tag-pill { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(201,168,76,0.12); color: var(--gold-soft); padding: 0.2rem 0.65rem; border-radius: 20px; border: 1px solid rgba(201,168,76,0.25); }
+.read-featured { display: inline-block; margin-top: 1.2rem; font-size: 0.82rem; color: var(--gold); font-weight: 500; letter-spacing: 0.04em; }
+
+/* FILTER */
+.filter-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 2rem; justify-content: center; }
+.filter-btn { background: transparent; border: 1px solid rgba(201,168,76,0.3); color: var(--text-muted); padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; transition: all 0.2s; font-family: 'DM Sans', sans-serif; }
+.filter-btn:hover, .filter-btn.active { background: rgba(201,168,76,0.12); border-color: var(--gold); color: var(--gold); }
+
+/* GRID */
+.blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.4rem; padding-bottom: 4rem; }
+.blog-card { background: var(--white); border-radius: 10px; padding: 1.8rem; border: 1px solid rgba(0,0,0,0.06); transition: box-shadow 0.25s, transform 0.25s; display: flex; flex-direction: column; cursor: pointer; }
+.blog-card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.1); transform: translateY(-3px); }
+.blog-card.hidden { display: none; }
+.card-category { font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; }
+.card-q { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 400; font-style: italic; color: var(--ink); line-height: 1.4; margin-bottom: 0.8rem; }
+.card-preview { font-size: 0.88rem; color: var(--text-muted); line-height: 1.75; flex: 1; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.card-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.06); }
+.card-date { font-size: 0.72rem; color: var(--text-muted); }
+.card-read { font-size: 0.78rem; color: var(--gold); font-weight: 500; }
+
+.post-body { padding: 2.5rem; }
+.post-body p { font-size: 0.97rem; line-height: 1.95; color: var(--text-body); margin-bottom: 1.3rem; }
+.post-body h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 600; color: var(--ink); margin: 2rem 0 0.8rem; }
+.post-body blockquote { border-left: 3px solid var(--gold); padding: 0.8rem 1.2rem; margin: 1.5rem 0; background: rgba(201,168,76,0.05); border-radius: 0 8px 8px 0; }
+.post-body blockquote p { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.08rem; color: var(--cosmos); margin: 0; }
+.post-body .mantra { text-align: center; font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-style: italic; color: var(--gold); padding: 1.5rem; background: rgba(201,168,76,0.05); border-radius: 8px; margin: 1.5rem 0; }
+
+.quora-link { font-size: 0.82rem; color: var(--gold); text-decoration: none; font-weight: 500; }
+.quora-link:hover { text-decoration: underline; }
+
+/* DEBATE BOX */
+.debate { margin-top: 2.5rem; padding: 1.6rem 1.8rem; background: var(--mist); border-radius: 10px; }
+.post-body .debate h2 { margin-top: 0; }
+.post-body .debate .debate-q { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-style: italic; color: var(--ink); line-height: 1.4; }
+.debate a { color: var(--cosmos); font-weight: 500; }
+
+/* RELATED POSTS */
+.related { padding: 0 2.5rem 2rem; }
+.related h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: var(--ink); margin-bottom: 0.7rem; }
+.related a { display: block; padding: 0.7rem 0; border-top: 1px solid rgba(0,0,0,0.08); color: var(--cosmos); text-decoration: none; font-size: 0.92rem; }
+.related a:hover { text-decoration: underline; }
+
+/* ABOUT */
+.about { background: var(--mist); padding: 5rem 2rem; }
+.about-inner { max-width: 680px; margin: 0 auto; text-align: center; }
+.about-symbol { font-size: 2.2rem; margin-bottom: 1.2rem; }
+.about-inner h2 { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 400; color: var(--ink); margin-bottom: 1rem; }
+.about-inner p { color: var(--text-muted); font-size: 0.95rem; line-height: 1.9; margin-bottom: 1rem; }
+.about-quote { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.1rem; color: var(--cosmos); margin-top: 1.5rem; border-left: 2px solid var(--gold); padding-left: 1.2rem; text-align: left; }
+
+/* FOOTER */
+footer { background: var(--ink); text-align: center; padding: 2rem; color: rgba(255,255,255,0.3); font-size: 0.78rem; letter-spacing: 0.04em; }
+footer span { color: var(--gold); }
+footer a { color: rgba(201,168,76,0.6); text-decoration: none; }
+footer a:hover { color: var(--gold); }
+
+@media (max-width: 600px) {
+  .blog-grid { grid-template-columns: 1fr; }
+  .featured-card { padding: 2rem 1.5rem; }
+  nav { padding: 0 1rem; }
+  .nav-links { gap: 1rem; }
+  .nav-links a { font-size: 0.75rem; }
+  .post-body { padding: 1.5rem; }
+  .related { padding: 0 1.5rem 1.5rem; }
+  
+  
+}
+  
+/* POST PAGES AND READABILITY */
+a.blog-card, a.featured-card { text-decoration: none; color: inherit; }
+a.featured-card { display: block; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.card-category, .card-read, .section-head .eyebrow, .filter-btn.active, .filter-btn:hover { color: #7d6118; }
+.qa-date { color: rgba(255,255,255,0.65); }
+footer { color: rgba(255,255,255,0.65); }
+footer a { color: var(--gold-soft); }
+.post-head { background: linear-gradient(160deg, var(--ink), var(--cosmos)); padding: 4rem 1.5rem 3rem; }
+.post-wrap { max-width: 720px; margin: 0 auto; }
+.post-head .cat { color: var(--gold-soft); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; }
+.post-head h1 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; color: var(--white); margin: 0.8rem 0 1.2rem; }
+.post-head .meta { color: rgba(255,255,255,0.7); font-size: 0.85rem; }
+.post-main { padding: 2.5rem 1.5rem 3.5rem; max-width: 768px; }
+.blog-card .card-preview { flex: none; }
+.blog-card .card-footer { margin-top: auto; }
+.blog-card .card-preview { margin-bottom: 1.2rem; }
+.post-body { padding: 0; }
+.post-body > p { font-size: 1.05rem; line-height: 1.85; }
+.post-main .related { padding: 2.5rem 0 0; }
+.post-main .related h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--ink); margin-bottom: 0.7rem; }
+.post-main .related a { padding: 0.9rem 0; font-size: 1rem; }
+.back { display: inline-block; margin-top: 2rem; color: var(--cosmos); font-weight: 500; }
