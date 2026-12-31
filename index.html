@@ -29,6 +29,7 @@
   </div>
 </nav>
 
+<main>
 <!-- HERO -->
 <section class="hero">
   <div class="hero-label">Where Inquiry Meets Awakening</div>
@@ -65,6 +66,12 @@
 
     <!-- Newest first. To add a post: copy one card, change the link, title, text and date. -->
     <div class="blog-grid" id="blogGrid">
+      <a class="blog-card" data-category="consciousness" href="evidence-for-reincarnation.html">
+        <span class="card-category">Consciousness</span>
+        <h3 class="card-q">Is there evidence for reincarnation?</h3>
+        <p class="card-preview">In the early 1930s, a little girl in Delhi told her parents that this was not her real home. Her real home, she said, was in Mathura. She had a husband there. She had a son. And she had died ten days after giving birth to him…</p>
+        <span class="card-footer"><span class="card-date">December 31, 2026</span><span class="card-read">5 min read &#8594;</span></span>
+      </a>
       <a class="blog-card" data-category="vedic" href="something-and-nothing.html">
         <span class="card-category">Vedic Wisdom</span>
         <h3 class="card-q">Does something always come from something, or from nothing?</h3>
@@ -116,7 +123,7 @@
       <a class="blog-card" data-category="consciousness" href="maya-touch.html">
         <span class="card-category">Consciousness</span>
         <h3 class="card-q">If we are all made of atoms that never touch each other, why do we feel the touch of others?</h3>
-        <p class="card-preview">Because what you call "touch" was never about atoms. And i will take a moment to explain it. It was always about Maya. And physics just spent three hundred years proving it. When you hold someone's hand, your atoms don't touch…</p>
+        <p class="card-preview">Because what you call "touch" was never about atoms. And I will take a moment to explain it. It was always about Maya. And physics just spent three hundred years proving it. When you hold someone's hand, your atoms don't touch…</p>
         <span class="card-footer"><span class="card-date">May 2, 2026</span><span class="card-read">4 min read &#8594;</span></span>
       </a>
       <a class="blog-card" data-category="consciousness" href="near-death-experiences.html">
@@ -164,14 +171,15 @@
     <div class="about-quote">"Science asks how. Spirituality asks why. We ask both."</div>
   </div>
 </section>
+</main>
 
 <footer>
-  <p>&#10022; <span>Spiritual Scientists</span> &nbsp;&middot;&nbsp; <a href="https://scientificspirituals.quora.com" target="_blank">Also on Quora</a> &nbsp;&middot;&nbsp; All questions welcome. All answers provisional.</p>
+  <p>&#10022; <span>Spiritual Scientists</span> &nbsp;&middot;&nbsp; <a href="https://scientificspirituals.quora.com" target="_blank" rel="noopener">Also on Quora</a> &nbsp;&middot;&nbsp; All questions welcome. All answers provisional.</p>
 </footer>
 
 <script>
 // Older links such as #true-self-nachiketa now go to that post's own page
-var slugs = ["something-and-nothing", "after-death-yajnavalkya", "puranas-time-dilation", "origin-time-space-matter", "why-do-i-exist", "true-self-nachiketa", "invisible-universe", "choiceless-awareness", "maya-touch", "near-death-experiences", "mantra-brain", "science-of-prayer", "monks-neuroscience", "quantum-consciousness"];
+var slugs = ["evidence-for-reincarnation", "something-and-nothing", "after-death-yajnavalkya", "puranas-time-dilation", "origin-time-space-matter", "why-do-i-exist", "true-self-nachiketa", "invisible-universe", "choiceless-awareness", "maya-touch", "near-death-experiences", "mantra-brain", "science-of-prayer", "monks-neuroscience", "quantum-consciousness"];
 var old = location.hash.slice(1);
 if (slugs.indexOf(old) > -1) location.replace(old + '.html');
 
