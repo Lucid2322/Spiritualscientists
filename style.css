@@ -112,6 +112,10 @@ footer a:hover { color: var(--gold); }
 /* POST PAGES AND READABILITY */
 a.blog-card, a.featured-card { text-decoration: none; color: inherit; }
 a.featured-card { display: block; }
+.comments { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(0,0,0,0.1); scroll-margin-top: 70px; }
+.comments h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.7rem; font-weight: 600; color: var(--ink); }
+.comments > p { margin: 0.4rem 0 1.4rem; }
+.comments > p a { color: var(--cosmos); }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .card-category, .card-read, .section-head .eyebrow, .filter-btn.active, .filter-btn:hover { color: #7d6118; }
 .qa-date { color: rgba(255,255,255,0.65); }
