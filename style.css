@@ -121,6 +121,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
 .qa-date { color: rgba(255,255,255,0.65); }
 footer { color: rgba(255,255,255,0.65); }
 footer a { color: var(--gold-soft); text-decoration: underline; }
+footer .privacy { font-size: 0.8rem; max-width: 640px; margin: 1rem auto 0; line-height: 1.6; }
 .filter-btn { color: #625d6c; }
 .filter-btn.active, .filter-btn:hover { color: #7d6118; }
 .card-preview, .card-date { color: #625d6c; }
